@@ -38,3 +38,7 @@ To create a book that grants you Operator status when clicked:
 ## ⚠️ Disclaimer
 
 This mod is for educational and testing purposes only. Use it responsibly and only on servers where you have permission to test vulnerabilities. The author is not responsible for any bans or damage caused by the use of this mod.
+
+## Community & Support
+
+Need help, report a bug, or discuss this project? Join the [AnNgTv Community on Discord](https://discord.gg/5KvDH4UJcZ).
